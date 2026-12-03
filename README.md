@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/03-PM](reports/2026/12/03-PM.md)
 - [2026/12/02-AM](reports/2026/12/02-AM.md)
 - [2026/12/01-PM](reports/2026/12/01-PM.md)
 - [2026/11/30-PM](reports/2026/11/30-PM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/11/26-PM](reports/2026/11/26-PM.md)
 - [2026/11/26-AM](reports/2026/11/26-AM.md)
 - [2026/11/25-PM](reports/2026/11/25-PM.md)
-- [2026/11/25-AM](reports/2026/11/25-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-21606: Atlassian Jira Software Data Center](alerts/2026/12/2026-12-03_1859_CVE-2026-21606.md)
 - [🔴 CVE-2026-133637: Apache Struts: Validation message evaluated as an expression in the Bean Validation plugin](alerts/2026/12/2026-12-02_1631_CVE-2026-133637.md)
 - [🔴 CVE-2026-61500: Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key](alerts/2026/12/2026-12-01_1843_CVE-2026-61500.md)
 - [🔴 CVE-2026-125160: TYPO3 CMS - Information Disclosure in Form Framework](alerts/2026/12/2026-12-01_1843_CVE-2026-125160.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-133311: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133311.md)
 - [🔴 CVE-2026-133303: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133303.md)
 - [🔴 CVE-2026-133275: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133275.md)
-- [🔴 CVE-2026-103406: Session Smart Conductor: An unauthenticated attacker causes arbitrary command execution during key management.](alerts/2026/11/2026-11-26_1014_CVE-2026-103406.md)
 
 <!-- AUTO:END -->
