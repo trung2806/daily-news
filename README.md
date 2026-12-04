@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/04-AM](reports/2026/12/04-AM.md)
 - [2026/12/03-PM](reports/2026/12/03-PM.md)
 - [2026/12/02-AM](reports/2026/12/02-AM.md)
 - [2026/12/01-PM](reports/2026/12/01-PM.md)
@@ -114,10 +115,12 @@ python -m pytest -q tests
 - [2026/11/27-AM](reports/2026/11/27-AM.md)
 - [2026/11/26-PM](reports/2026/11/26-PM.md)
 - [2026/11/26-AM](reports/2026/11/26-AM.md)
-- [2026/11/25-PM](reports/2026/11/25-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-87887: Acronis Acronis Backup](alerts/2026/12/2026-12-04_1448_CVE-2026-87887.md)
+- [🔴 CVE-2026-84645: Jenkins Project Jenkins](alerts/2026/12/2026-12-04_1448_CVE-2026-84645.md)
+- [🔴 CVE-2026-123903: vCenter authentication-bypass vulnerability](alerts/2026/12/2026-12-04_1448_CVE-2026-123903.md)
 - [🔴 CVE-2026-21606: Atlassian Jira Software Data Center](alerts/2026/12/2026-12-03_1859_CVE-2026-21606.md)
 - [🔴 CVE-2026-133637: Apache Struts: Validation message evaluated as an expression in the Bean Validation plugin](alerts/2026/12/2026-12-02_1631_CVE-2026-133637.md)
 - [🔴 CVE-2026-61500: Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key](alerts/2026/12/2026-12-01_1843_CVE-2026-61500.md)
@@ -130,8 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-133469: Xen Orchestra: Empty-object login token](alerts/2026/11/2026-11-26_1014_CVE-2026-133469.md)
 - [🔴 CVE-2026-133324: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133324.md)
 - [🔴 CVE-2026-133323: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133323.md)
-- [🔴 CVE-2026-133311: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133311.md)
-- [🔴 CVE-2026-133303: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133303.md)
-- [🔴 CVE-2026-133275: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133275.md)
 
 <!-- AUTO:END -->
