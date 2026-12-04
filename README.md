@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/05-AM](reports/2026/12/05-AM.md)
 - [2026/12/04-PM](reports/2026/12/04-PM.md)
 - [2026/12/04-AM](reports/2026/12/04-AM.md)
 - [2026/12/03-PM](reports/2026/12/03-PM.md)
@@ -114,10 +115,12 @@ python -m pytest -q tests
 - [2026/11/28-AM](reports/2026/11/28-AM.md)
 - [2026/11/27-PM](reports/2026/11/27-PM.md)
 - [2026/11/27-AM](reports/2026/11/27-AM.md)
-- [2026/11/26-PM](reports/2026/11/26-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-80326: Improper Preservation of Permissions for Managed Object Fields](alerts/2026/12/2026-12-05_0629_CVE-2026-80326.md)
+- [🔴 CVE-2026-80325: Incorrect Permission Assignment for Policy Objects](alerts/2026/12/2026-12-05_0629_CVE-2026-80325.md)
+- [🔴 CVE-2026-139934: Azure API Management Elevation of Privilege Vulnerability](alerts/2026/12/2026-12-05_0629_CVE-2026-139934.md)
 - [🔴 CVE-2026-87887: Acronis Acronis Backup](alerts/2026/12/2026-12-04_1448_CVE-2026-87887.md)
 - [🔴 CVE-2026-84645: Jenkins Project Jenkins](alerts/2026/12/2026-12-04_1448_CVE-2026-84645.md)
 - [🔴 CVE-2026-123903: vCenter authentication-bypass vulnerability](alerts/2026/12/2026-12-04_1448_CVE-2026-123903.md)
@@ -130,8 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](alerts/2026/11/2026-11-28_1119_CVE-2026-120705.md)
 - [🔴 CVE-2026-47892: Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints](alerts/2026/11/2026-11-26_1014_CVE-2026-47892.md)
 - [🔴 CVE-2026-47884: Spring Framework Improper Path Limitation in XsltView](alerts/2026/11/2026-11-26_1014_CVE-2026-47884.md)
-- [🔴 CVE-2026-133469: Xen Orchestra: Empty-object login token](alerts/2026/11/2026-11-26_1014_CVE-2026-133469.md)
-- [🔴 CVE-2026-133324: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133324.md)
-- [🔴 CVE-2026-133323: Mitel MiCollab](alerts/2026/11/2026-11-26_1014_CVE-2026-133323.md)
 
 <!-- AUTO:END -->
