@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/08-AM](reports/2026/12/08-AM.md)
 - [2026/12/07-AM](reports/2026/12/07-AM.md)
 - [2026/12/06-PM](reports/2026/12/06-PM.md)
 - [2026/12/06-AM](reports/2026/12/06-AM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/11/30-PM](reports/2026/11/30-PM.md)
 - [2026/11/30-AM](reports/2026/11/30-AM.md)
 - [2026/11/29-PM](reports/2026/11/29-PM.md)
-- [2026/11/29-AM](reports/2026/11/29-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_0646_CVE-2026-145693.md)
 - [🔴 CVE-2026-80326: Improper Preservation of Permissions for Managed Object Fields](alerts/2026/12/2026-12-05_0629_CVE-2026-80326.md)
 - [🔴 CVE-2026-80325: Incorrect Permission Assignment for Policy Objects](alerts/2026/12/2026-12-05_0629_CVE-2026-80325.md)
 - [🔴 CVE-2026-139934: Azure API Management Elevation of Privilege Vulnerability](alerts/2026/12/2026-12-05_0629_CVE-2026-139934.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability](alerts/2026/11/2026-11-28_1119_CVE-2026-129243.md)
 - [🔴 CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](alerts/2026/11/2026-11-28_1119_CVE-2026-120705.md)
 - [🔴 CVE-2026-47892: Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints](alerts/2026/11/2026-11-26_1014_CVE-2026-47892.md)
-- [🔴 CVE-2026-47884: Spring Framework Improper Path Limitation in XsltView](alerts/2026/11/2026-11-26_1014_CVE-2026-47884.md)
 
 <!-- AUTO:END -->
