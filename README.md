@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/07-AM](reports/2026/12/07-AM.md)
 - [2026/12/06-PM](reports/2026/12/06-PM.md)
 - [2026/12/06-AM](reports/2026/12/06-AM.md)
 - [2026/12/05-PM](reports/2026/12/05-PM.md)
@@ -114,7 +115,6 @@ python -m pytest -q tests
 - [2026/11/30-AM](reports/2026/11/30-AM.md)
 - [2026/11/29-PM](reports/2026/11/29-PM.md)
 - [2026/11/29-AM](reports/2026/11/29-AM.md)
-- [2026/11/28-PM](reports/2026/11/28-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
