@@ -118,6 +118,7 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_1540_CVE-2026-145693.md)
 - [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_0646_CVE-2026-145693.md)
 - [🔴 CVE-2026-80326: Improper Preservation of Permissions for Managed Object Fields](alerts/2026/12/2026-12-05_0629_CVE-2026-80326.md)
 - [🔴 CVE-2026-80325: Incorrect Permission Assignment for Policy Objects](alerts/2026/12/2026-12-05_0629_CVE-2026-80325.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-136716: Drupal core - Highly critical - Access bypass - SA-CORE-2026-019](alerts/2026/11/2026-11-28_1119_CVE-2026-136716.md)
 - [🔴 CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability](alerts/2026/11/2026-11-28_1119_CVE-2026-129243.md)
 - [🔴 CVE-2026-120705: OSGeo GeoServer XML Injection Vulnerability](alerts/2026/11/2026-11-28_1119_CVE-2026-120705.md)
-- [🔴 CVE-2026-47892: Spring Framework Header Predicate Bypass in WebFlux Functional Endpoints](alerts/2026/11/2026-11-26_1014_CVE-2026-47892.md)
 
 <!-- AUTO:END -->
