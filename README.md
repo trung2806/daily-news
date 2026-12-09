@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/09-PM](reports/2026/12/09-PM.md)
 - [2026/12/09-AM](reports/2026/12/09-AM.md)
 - [2026/12/08-PM](reports/2026/12/08-PM.md)
 - [2026/12/08-AM](reports/2026/12/08-AM.md)
@@ -114,10 +115,13 @@ python -m pytest -q tests
 - [2026/12/03-PM](reports/2026/12/03-PM.md)
 - [2026/12/02-AM](reports/2026/12/02-AM.md)
 - [2026/12/01-PM](reports/2026/12/01-PM.md)
-- [2026/11/30-PM](reports/2026/11/30-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-145717.md)
+- [🔴 CVE-2026-142748: .NET Framework Remote Code Execution Vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-142748.md)
+- [🔴 CVE-2026-131530: Cisco Secure Email Gateway Code Injection Vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-131530.md)
+- [🔴 CVE-2025-55752: Apache Tomcat: Directory traversal via rewrite with possible RCE if PUT is enabled](alerts/2026/12/2026-12-10_0224_CVE-2025-55752.md)
 - [🔴 CVE-2026-99362: nfsd: preflight SEQUENCE replies before accepting a slot](alerts/2026/12/2026-12-09_0356_CVE-2026-99362.md)
 - [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_1540_CVE-2026-145693.md)
 - [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_0646_CVE-2026-145693.md)
@@ -129,9 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-123903: vCenter authentication-bypass vulnerability](alerts/2026/12/2026-12-04_1448_CVE-2026-123903.md)
 - [🔴 CVE-2026-21606: Atlassian Jira Software Data Center](alerts/2026/12/2026-12-03_1859_CVE-2026-21606.md)
 - [🔴 CVE-2026-133637: Apache Struts: Validation message evaluated as an expression in the Bean Validation plugin](alerts/2026/12/2026-12-02_1631_CVE-2026-133637.md)
-- [🔴 CVE-2026-61500: Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key](alerts/2026/12/2026-12-01_1843_CVE-2026-61500.md)
-- [🔴 CVE-2026-125160: TYPO3 CMS - Information Disclosure in Form Framework](alerts/2026/12/2026-12-01_1843_CVE-2026-125160.md)
-- [🔴 CVE-2026-136716: Drupal core - Highly critical - Access bypass - SA-CORE-2026-019](alerts/2026/11/2026-11-28_1119_CVE-2026-136716.md)
-- [🔴 CVE-2026-129243: OSGeo GeoServer Incorrect Authorization Vulnerability](alerts/2026/11/2026-11-28_1119_CVE-2026-129243.md)
 
 <!-- AUTO:END -->
