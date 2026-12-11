@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/11-AM](reports/2026/12/11-AM.md)
 - [2026/12/10-AM](reports/2026/12/10-AM.md)
 - [2026/12/09-PM](reports/2026/12/09-PM.md)
 - [2026/12/09-AM](reports/2026/12/09-AM.md)
@@ -114,10 +115,15 @@ python -m pytest -q tests
 - [2026/12/04-PM](reports/2026/12/04-PM.md)
 - [2026/12/04-AM](reports/2026/12/04-AM.md)
 - [2026/12/03-PM](reports/2026/12/03-PM.md)
-- [2026/12/02-AM](reports/2026/12/02-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager](alerts/2026/12/2026-12-11_0857_CVE-2026-147577.md)
+- [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-145705.md)
+- [🔴 CVE-2026-136858: JetBrains TeamCity](alerts/2026/12/2026-12-11_0857_CVE-2026-136858.md)
+- [🔴 CVE-2026-128090: PHAR OpenSSL signature bypass via algorithm downgrade](alerts/2026/12/2026-12-11_0857_CVE-2026-128090.md)
+- [🔴 CVE-2026-105519: Microsoft Internet Information Services Remote Code Execution Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-105519.md)
+- [🔴 CVE-2026-0342: PAN-OS: Improper Signature Validation Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-0342.md)
 - [🔴 CVE-2026-52910: bpf: Free reuseport cBPF prog after RCU grace period.](alerts/2026/12/2026-12-10_1533_CVE-2026-52910.md)
 - [🔴 CVE-2026-23871: Meta Platforms WhatsApp](alerts/2026/12/2026-12-10_1533_CVE-2026-23871.md)
 - [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-145717.md)
@@ -127,11 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-0342: PAN-OS: Improper Signature Validation Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-0342.md)
 - [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-145717.md)
 - [🔴 CVE-2026-142748: .NET Framework Remote Code Execution Vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-142748.md)
-- [🔴 CVE-2026-131530: Cisco Secure Email Gateway Code Injection Vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-131530.md)
-- [🔴 CVE-2025-55752: Apache Tomcat: Directory traversal via rewrite with possible RCE if PUT is enabled](alerts/2026/12/2026-12-10_0224_CVE-2025-55752.md)
-- [🔴 CVE-2026-99362: nfsd: preflight SEQUENCE replies before accepting a slot](alerts/2026/12/2026-12-09_0356_CVE-2026-99362.md)
-- [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_1540_CVE-2026-145693.md)
-- [🔴 CVE-2026-145693: Microsoft Exchange Server Spoofing Vulnerability](alerts/2026/12/2026-12-08_0646_CVE-2026-145693.md)
-- [🔴 CVE-2026-80326: Improper Preservation of Permissions for Managed Object Fields](alerts/2026/12/2026-12-05_0629_CVE-2026-80326.md)
 
 <!-- AUTO:END -->
