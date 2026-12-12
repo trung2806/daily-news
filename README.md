@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/12-AM](reports/2026/12/12-AM.md)
 - [2026/12/11-PM](reports/2026/12/11-PM.md)
 - [2026/12/11-AM](reports/2026/12/11-AM.md)
 - [2026/12/10-AM](reports/2026/12/10-AM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/12/05-PM](reports/2026/12/05-PM.md)
 - [2026/12/05-AM](reports/2026/12/05-AM.md)
 - [2026/12/04-PM](reports/2026/12/04-PM.md)
-- [2026/12/04-AM](reports/2026/12/04-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-140097: Vite: Remote code execution using `__vite-browser-external` virtual module](alerts/2026/12/2026-12-12_1625_CVE-2026-140097.md)
 - [🔴 CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager](alerts/2026/12/2026-12-11_0857_CVE-2026-147577.md)
 - [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-145705.md)
 - [🔴 CVE-2026-136858: JetBrains TeamCity](alerts/2026/12/2026-12-11_0857_CVE-2026-136858.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-131530: Cisco Secure Email Gateway Code Injection Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-131530.md)
 - [🔴 CVE-2026-0342: PAN-OS: Improper Signature Validation Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-0342.md)
 - [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-145717.md)
-- [🔴 CVE-2026-142748: .NET Framework Remote Code Execution Vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-142748.md)
 
 <!-- AUTO:END -->
