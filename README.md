@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/15-PM](reports/2026/12/15-PM.md)
 - [2026/12/15-AM](reports/2026/12/15-AM.md)
 - [2026/12/14-AM](reports/2026/12/14-AM.md)
 - [2026/12/13-PM](reports/2026/12/13-PM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/12/08-PM](reports/2026/12/08-PM.md)
 - [2026/12/08-AM](reports/2026/12/08-AM.md)
 - [2026/12/07-AM](reports/2026/12/07-AM.md)
-- [2026/12/06-PM](reports/2026/12/06-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-141110: An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance](alerts/2026/12/2026-12-15_2359_CVE-2026-141110.md)
 - [🔴 CVE-2026-140097: Vite: Remote code execution using `__vite-browser-external` virtual module](alerts/2026/12/2026-12-12_1625_CVE-2026-140097.md)
 - [🔴 CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager](alerts/2026/12/2026-12-11_0857_CVE-2026-147577.md)
 - [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-145705.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-142748: .NET Framework Remote Code Execution Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-142748.md)
 - [🔴 CVE-2026-131530: Cisco Secure Email Gateway Code Injection Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-131530.md)
 - [🔴 CVE-2026-0342: PAN-OS: Improper Signature Validation Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-0342.md)
-- [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_0224_CVE-2026-145717.md)
 
 <!-- AUTO:END -->
