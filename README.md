@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/16-PM](reports/2026/12/16-PM.md)
 - [2026/12/16-AM](reports/2026/12/16-AM.md)
 - [2026/12/15-PM](reports/2026/12/15-PM.md)
 - [2026/12/15-AM](reports/2026/12/15-AM.md)
@@ -114,24 +115,23 @@ python -m pytest -q tests
 - [2026/12/09-PM](reports/2026/12/09-PM.md)
 - [2026/12/09-AM](reports/2026/12/09-AM.md)
 - [2026/12/08-PM](reports/2026/12/08-PM.md)
-- [2026/12/08-AM](reports/2026/12/08-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
-- [🔴 CVE-2026-142119: Unauthenticated Remote Code Execution Through ASP.NET ViewState](alerts/2026/12/2026-12-16_1458_CVE-2026-142119.md)
-- [🔴 CVE-2026-123903: vCenter authentication-bypass vulnerability](alerts/2026/12/2026-12-16_1458_CVE-2026-123903.md)
-- [🔴 CVE-2019-0221: Apache Apache Tomcat](alerts/2026/12/2026-12-16_1458_CVE-2019-0221.md)
-- [🔴 CVE-2026-141110: An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance](alerts/2026/12/2026-12-15_2359_CVE-2026-141110.md)
-- [🔴 CVE-2026-140097: Vite: Remote code execution using `__vite-browser-external` virtual module](alerts/2026/12/2026-12-12_1625_CVE-2026-140097.md)
-- [🔴 CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager](alerts/2026/12/2026-12-11_0857_CVE-2026-147577.md)
-- [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-145705.md)
-- [🔴 CVE-2026-136858: JetBrains TeamCity](alerts/2026/12/2026-12-11_0857_CVE-2026-136858.md)
-- [🔴 CVE-2026-128090: PHAR OpenSSL signature bypass via algorithm downgrade](alerts/2026/12/2026-12-11_0857_CVE-2026-128090.md)
-- [🔴 CVE-2026-105519: Microsoft Internet Information Services Remote Code Execution Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-105519.md)
-- [🔴 CVE-2026-0342: PAN-OS: Improper Signature Validation Vulnerability](alerts/2026/12/2026-12-11_0857_CVE-2026-0342.md)
-- [🔴 CVE-2026-52910: bpf: Free reuseport cBPF prog after RCU grace period.](alerts/2026/12/2026-12-10_1533_CVE-2026-52910.md)
-- [🔴 CVE-2026-23871: Meta Platforms WhatsApp](alerts/2026/12/2026-12-10_1533_CVE-2026-23871.md)
-- [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-145717.md)
-- [🔴 CVE-2026-144435: F5 AI Guardrails and Red Team Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-144435.md)
+- [🔴 CVE-2026-86934: Claris FileMaker Server](alerts/2026/12/2026-12-17_0152_CVE-2026-86934.md)
+- [🔴 CVE-2026-58073: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58073.md)
+- [🔴 CVE-2026-58072: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58072.md)
+- [🔴 CVE-2026-41225: iControl REST vulnerability](alerts/2026/12/2026-12-17_0152_CVE-2026-41225.md)
+- [🔴 CVE-2026-142383: Fortinet FortiWeb](alerts/2026/12/2026-12-17_0152_CVE-2026-142383.md)
+- [🔴 CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability](alerts/2026/12/2026-12-17_0152_CVE-2026-131524.md)
+- [🔴 CVE-2026-120017: Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)](alerts/2026/12/2026-12-17_0152_CVE-2026-120017.md)
+- [🔴 CVE-2025-54249: Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)](alerts/2026/12/2026-12-17_0152_CVE-2025-54249.md)
+- [🔴 CVE-2025-46337: SQL injection in ADOdb PostgreSQL driver pg_insert_id() method](alerts/2026/12/2026-12-17_0152_CVE-2025-46337.md)
+- [🔴 CVE-2025-4576: Liferay Portal and DXP](alerts/2026/12/2026-12-17_0152_CVE-2025-4576.md)
+- [🔴 CVE-2025-4388: Liferay Portal and DXP](alerts/2026/12/2026-12-17_0152_CVE-2025-4388.md)
+- [🔴 CVE-2025-4123: Grafana Grafana](alerts/2026/12/2026-12-17_0152_CVE-2025-4123.md)
+- [🔴 CVE-2025-29927: Authorization Bypass in Next.js Middleware](alerts/2026/12/2026-12-17_0152_CVE-2025-29927.md)
+- [🔴 CVE-2024-9464: Expedition: Authenticated OS Command Injection Vulnerability Leads to Firewall Admin Credential Disclosure](alerts/2026/12/2026-12-17_0152_CVE-2024-9464.md)
+- [🔴 CVE-2024-38474: Apache HTTP Server weakness with encoded question marks in backreferences](alerts/2026/12/2026-12-17_0152_CVE-2024-38474.md)
 
 <!-- AUTO:END -->
