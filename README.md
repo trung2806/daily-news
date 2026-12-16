@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/16-AM](reports/2026/12/16-AM.md)
 - [2026/12/15-PM](reports/2026/12/15-PM.md)
 - [2026/12/15-AM](reports/2026/12/15-AM.md)
 - [2026/12/14-AM](reports/2026/12/14-AM.md)
@@ -114,10 +115,12 @@ python -m pytest -q tests
 - [2026/12/09-AM](reports/2026/12/09-AM.md)
 - [2026/12/08-PM](reports/2026/12/08-PM.md)
 - [2026/12/08-AM](reports/2026/12/08-AM.md)
-- [2026/12/07-AM](reports/2026/12/07-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-142119: Unauthenticated Remote Code Execution Through ASP.NET ViewState](alerts/2026/12/2026-12-16_1458_CVE-2026-142119.md)
+- [🔴 CVE-2026-123903: vCenter authentication-bypass vulnerability](alerts/2026/12/2026-12-16_1458_CVE-2026-123903.md)
+- [🔴 CVE-2019-0221: Apache Apache Tomcat](alerts/2026/12/2026-12-16_1458_CVE-2019-0221.md)
 - [🔴 CVE-2026-141110: An unauthenticated attacker can bypass authentication controls to access restricted resources on the appliance](alerts/2026/12/2026-12-15_2359_CVE-2026-141110.md)
 - [🔴 CVE-2026-140097: Vite: Remote code execution using `__vite-browser-external` virtual module](alerts/2026/12/2026-12-12_1625_CVE-2026-140097.md)
 - [🔴 CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager](alerts/2026/12/2026-12-11_0857_CVE-2026-147577.md)
@@ -130,8 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-23871: Meta Platforms WhatsApp](alerts/2026/12/2026-12-10_1533_CVE-2026-23871.md)
 - [🔴 CVE-2026-145717: BIG-IP APM vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-145717.md)
 - [🔴 CVE-2026-144435: F5 AI Guardrails and Red Team Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-144435.md)
-- [🔴 CVE-2026-142748: .NET Framework Remote Code Execution Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-142748.md)
-- [🔴 CVE-2026-131530: Cisco Secure Email Gateway Code Injection Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-131530.md)
-- [🔴 CVE-2026-0342: PAN-OS: Improper Signature Validation Vulnerability](alerts/2026/12/2026-12-10_1533_CVE-2026-0342.md)
 
 <!-- AUTO:END -->
