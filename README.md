@@ -118,6 +118,10 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-154269: Drupal Core Missing Authorization Vulnerability](alerts/2026/12/2026-12-18_0215_CVE-2026-154269.md)
+- [🔴 CVE-2026-151754: Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway](alerts/2026/12/2026-12-18_0215_CVE-2026-151754.md)
+- [🔴 CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection](alerts/2026/12/2026-12-18_0215_CVE-2026-151070.md)
+- [🔴 CVE-2026-145930: tls: set the copy cursor before cloning plaintext](alerts/2026/12/2026-12-18_0215_CVE-2026-145930.md)
 - [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-17_0752_CVE-2026-145705.md)
 - [🔴 CVE-2026-86934: Claris FileMaker Server](alerts/2026/12/2026-12-17_0152_CVE-2026-86934.md)
 - [🔴 CVE-2026-58073: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58073.md)
@@ -129,9 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2025-54249: Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)](alerts/2026/12/2026-12-17_0152_CVE-2025-54249.md)
 - [🔴 CVE-2025-46337: SQL injection in ADOdb PostgreSQL driver pg_insert_id() method](alerts/2026/12/2026-12-17_0152_CVE-2025-46337.md)
 - [🔴 CVE-2025-4576: Liferay Portal and DXP](alerts/2026/12/2026-12-17_0152_CVE-2025-4576.md)
-- [🔴 CVE-2025-4388: Liferay Portal and DXP](alerts/2026/12/2026-12-17_0152_CVE-2025-4388.md)
-- [🔴 CVE-2025-4123: Grafana Grafana](alerts/2026/12/2026-12-17_0152_CVE-2025-4123.md)
-- [🔴 CVE-2025-29927: Authorization Bypass in Next.js Middleware](alerts/2026/12/2026-12-17_0152_CVE-2025-29927.md)
-- [🔴 CVE-2024-9464: Expedition: Authenticated OS Command Injection Vulnerability Leads to Firewall Admin Credential Disclosure](alerts/2026/12/2026-12-17_0152_CVE-2024-9464.md)
 
 <!-- AUTO:END -->
