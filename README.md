@@ -118,6 +118,8 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-98432: ipv4: free inet_opt and ireq_opt after an RCU grace period](alerts/2026/12/2026-12-18_0553_CVE-2026-98432.md)
+- [🔴 CVE-2026-133146: Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments](alerts/2026/12/2026-12-18_0553_CVE-2026-133146.md)
 - [🔴 CVE-2026-154269: Drupal Core Missing Authorization Vulnerability](alerts/2026/12/2026-12-18_0215_CVE-2026-154269.md)
 - [🔴 CVE-2026-151754: Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway](alerts/2026/12/2026-12-18_0215_CVE-2026-151754.md)
 - [🔴 CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection](alerts/2026/12/2026-12-18_0215_CVE-2026-151070.md)
@@ -131,7 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability](alerts/2026/12/2026-12-17_0152_CVE-2026-131524.md)
 - [🔴 CVE-2026-120017: Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)](alerts/2026/12/2026-12-17_0152_CVE-2026-120017.md)
 - [🔴 CVE-2025-54249: Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)](alerts/2026/12/2026-12-17_0152_CVE-2025-54249.md)
-- [🔴 CVE-2025-46337: SQL injection in ADOdb PostgreSQL driver pg_insert_id() method](alerts/2026/12/2026-12-17_0152_CVE-2025-46337.md)
-- [🔴 CVE-2025-4576: Liferay Portal and DXP](alerts/2026/12/2026-12-17_0152_CVE-2025-4576.md)
 
 <!-- AUTO:END -->
