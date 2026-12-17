@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/17-AM](reports/2026/12/17-AM.md)
 - [2026/12/16-PM](reports/2026/12/16-PM.md)
 - [2026/12/16-AM](reports/2026/12/16-AM.md)
 - [2026/12/15-PM](reports/2026/12/15-PM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/12/10-AM](reports/2026/12/10-AM.md)
 - [2026/12/09-PM](reports/2026/12/09-PM.md)
 - [2026/12/09-AM](reports/2026/12/09-AM.md)
-- [2026/12/08-PM](reports/2026/12/08-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-17_0752_CVE-2026-145705.md)
 - [🔴 CVE-2026-86934: Claris FileMaker Server](alerts/2026/12/2026-12-17_0152_CVE-2026-86934.md)
 - [🔴 CVE-2026-58073: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58073.md)
 - [🔴 CVE-2026-58072: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58072.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2025-4123: Grafana Grafana](alerts/2026/12/2026-12-17_0152_CVE-2025-4123.md)
 - [🔴 CVE-2025-29927: Authorization Bypass in Next.js Middleware](alerts/2026/12/2026-12-17_0152_CVE-2025-29927.md)
 - [🔴 CVE-2024-9464: Expedition: Authenticated OS Command Injection Vulnerability Leads to Firewall Admin Credential Disclosure](alerts/2026/12/2026-12-17_0152_CVE-2024-9464.md)
-- [🔴 CVE-2024-38474: Apache HTTP Server weakness with encoded question marks in backreferences](alerts/2026/12/2026-12-17_0152_CVE-2024-38474.md)
 
 <!-- AUTO:END -->
