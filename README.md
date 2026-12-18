@@ -118,6 +118,7 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-152654: SonicWall SMA1000](alerts/2026/12/2026-12-19_0250_CVE-2026-152654.md)
 - [🔴 CVE-2026-151083: Mysqlnd over-reads in greeting and column definition packets](alerts/2026/12/2026-12-18_2216_CVE-2026-151083.md)
 - [🔴 CVE-2026-127507: Oracle Corporation Oracle Database Server](alerts/2026/12/2026-12-18_2216_CVE-2026-127507.md)
 - [🔴 CVE-2026-43499: rtmutex: Use waiter::task instead of current in remove_waiter()](alerts/2026/12/2026-12-18_0907_CVE-2026-43499.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-58073: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58073.md)
 - [🔴 CVE-2026-58072: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58072.md)
 - [🔴 CVE-2026-41225: iControl REST vulnerability](alerts/2026/12/2026-12-17_0152_CVE-2026-41225.md)
-- [🔴 CVE-2026-142383: Fortinet FortiWeb](alerts/2026/12/2026-12-17_0152_CVE-2026-142383.md)
 
 <!-- AUTO:END -->
