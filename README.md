@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/18-AM](reports/2026/12/18-AM.md)
 - [2026/12/17-PM](reports/2026/12/17-PM.md)
 - [2026/12/17-AM](reports/2026/12/17-AM.md)
 - [2026/12/16-PM](reports/2026/12/16-PM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/12/11-PM](reports/2026/12/11-PM.md)
 - [2026/12/11-AM](reports/2026/12/11-AM.md)
 - [2026/12/10-AM](reports/2026/12/10-AM.md)
-- [2026/12/09-PM](reports/2026/12/09-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-43499: rtmutex: Use waiter::task instead of current in remove_waiter()](alerts/2026/12/2026-12-18_0907_CVE-2026-43499.md)
 - [🔴 CVE-2026-98432: ipv4: free inet_opt and ireq_opt after an RCU grace period](alerts/2026/12/2026-12-18_0553_CVE-2026-98432.md)
 - [🔴 CVE-2026-133146: Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments](alerts/2026/12/2026-12-18_0553_CVE-2026-133146.md)
 - [🔴 CVE-2026-154269: Drupal Core Missing Authorization Vulnerability](alerts/2026/12/2026-12-18_0215_CVE-2026-154269.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-142383: Fortinet FortiWeb](alerts/2026/12/2026-12-17_0152_CVE-2026-142383.md)
 - [🔴 CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability](alerts/2026/12/2026-12-17_0152_CVE-2026-131524.md)
 - [🔴 CVE-2026-120017: Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)](alerts/2026/12/2026-12-17_0152_CVE-2026-120017.md)
-- [🔴 CVE-2025-54249: Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)](alerts/2026/12/2026-12-17_0152_CVE-2025-54249.md)
 
 <!-- AUTO:END -->
