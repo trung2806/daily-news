@@ -118,20 +118,20 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-155117: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155117.md)
+- [🔴 CVE-2026-155112: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155112.md)
+- [🔴 CVE-2026-155111: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155111.md)
+- [🔴 CVE-2026-152079: Acronis Acronis Backup](alerts/2026/12/2026-12-19_0920_CVE-2026-152079.md)
+- [🔴 CVE-2026-152070: Acronis Acronis Backup](alerts/2026/12/2026-12-19_0920_CVE-2026-152070.md)
+- [🔴 CVE-2026-146888: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146888.md)
+- [🔴 CVE-2026-146879: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146879.md)
+- [🔴 CVE-2026-146868: Mitel MiCollab and MiVoice](alerts/2026/12/2026-12-19_0920_CVE-2026-146868.md)
+- [🔴 CVE-2026-146859: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146859.md)
+- [🔴 CVE-2026-146857: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146857.md)
 - [🔴 CVE-2026-152654: SonicWall SMA1000](alerts/2026/12/2026-12-19_0250_CVE-2026-152654.md)
 - [🔴 CVE-2026-151083: Mysqlnd over-reads in greeting and column definition packets](alerts/2026/12/2026-12-18_2216_CVE-2026-151083.md)
 - [🔴 CVE-2026-127507: Oracle Corporation Oracle Database Server](alerts/2026/12/2026-12-18_2216_CVE-2026-127507.md)
 - [🔴 CVE-2026-43499: rtmutex: Use waiter::task instead of current in remove_waiter()](alerts/2026/12/2026-12-18_0907_CVE-2026-43499.md)
 - [🔴 CVE-2026-98432: ipv4: free inet_opt and ireq_opt after an RCU grace period](alerts/2026/12/2026-12-18_0553_CVE-2026-98432.md)
-- [🔴 CVE-2026-133146: Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments](alerts/2026/12/2026-12-18_0553_CVE-2026-133146.md)
-- [🔴 CVE-2026-154269: Drupal Core Missing Authorization Vulnerability](alerts/2026/12/2026-12-18_0215_CVE-2026-154269.md)
-- [🔴 CVE-2026-151754: Unauthenticated Command Execution via Mail Log Interpretation in Barracuda Email Security Gateway](alerts/2026/12/2026-12-18_0215_CVE-2026-151754.md)
-- [🔴 CVE-2026-151070: MySQL string escaping bypass with the gb18030 charset can lead to SQL injection](alerts/2026/12/2026-12-18_0215_CVE-2026-151070.md)
-- [🔴 CVE-2026-145930: tls: set the copy cursor before cloning plaintext](alerts/2026/12/2026-12-18_0215_CVE-2026-145930.md)
-- [🔴 CVE-2026-145705: HTTP.sys Information Disclosure Vulnerability](alerts/2026/12/2026-12-17_0752_CVE-2026-145705.md)
-- [🔴 CVE-2026-86934: Claris FileMaker Server](alerts/2026/12/2026-12-17_0152_CVE-2026-86934.md)
-- [🔴 CVE-2026-58073: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58073.md)
-- [🔴 CVE-2026-58072: Veeam Service Provider Console](alerts/2026/12/2026-12-17_0152_CVE-2026-58072.md)
-- [🔴 CVE-2026-41225: iControl REST vulnerability](alerts/2026/12/2026-12-17_0152_CVE-2026-41225.md)
 
 <!-- AUTO:END -->
