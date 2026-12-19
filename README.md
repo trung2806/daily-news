@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/19-PM](reports/2026/12/19-PM.md)
 - [2026/12/19-AM](reports/2026/12/19-AM.md)
 - [2026/12/18-PM](reports/2026/12/18-PM.md)
 - [2026/12/18-AM](reports/2026/12/18-AM.md)
@@ -114,10 +115,10 @@ python -m pytest -q tests
 - [2026/12/13-PM](reports/2026/12/13-PM.md)
 - [2026/12/13-AM](reports/2026/12/13-AM.md)
 - [2026/12/12-AM](reports/2026/12/12-AM.md)
-- [2026/12/11-PM](reports/2026/12/11-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2019-11253: Kubernetes API Server JSON/YAML parsing vulnerable to resource exhaustion attack](alerts/2026/12/2026-12-19_2121_CVE-2019-11253.md)
 - [🔴 CVE-2026-155117: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155117.md)
 - [🔴 CVE-2026-155112: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155112.md)
 - [🔴 CVE-2026-155111: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155111.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-151083: Mysqlnd over-reads in greeting and column definition packets](alerts/2026/12/2026-12-18_2216_CVE-2026-151083.md)
 - [🔴 CVE-2026-127507: Oracle Corporation Oracle Database Server](alerts/2026/12/2026-12-18_2216_CVE-2026-127507.md)
 - [🔴 CVE-2026-43499: rtmutex: Use waiter::task instead of current in remove_waiter()](alerts/2026/12/2026-12-18_0907_CVE-2026-43499.md)
-- [🔴 CVE-2026-98432: ipv4: free inet_opt and ireq_opt after an RCU grace period](alerts/2026/12/2026-12-18_0553_CVE-2026-98432.md)
 
 <!-- AUTO:END -->
