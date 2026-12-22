@@ -118,6 +118,8 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-145459: Apple iOS and iPadOS](alerts/2026/12/2026-12-23_0405_CVE-2026-145459.md)
+- [🔴 CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform](alerts/2026/12/2026-12-23_0405_CVE-2026-138442.md)
 - [🔴 CVE-2019-11253: Kubernetes API Server JSON/YAML parsing vulnerable to resource exhaustion attack](alerts/2026/12/2026-12-19_2121_CVE-2019-11253.md)
 - [🔴 CVE-2026-155117: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155117.md)
 - [🔴 CVE-2026-155112: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155112.md)
@@ -131,7 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-146857: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146857.md)
 - [🔴 CVE-2026-152654: SonicWall SMA1000](alerts/2026/12/2026-12-19_0250_CVE-2026-152654.md)
 - [🔴 CVE-2026-151083: Mysqlnd over-reads in greeting and column definition packets](alerts/2026/12/2026-12-18_2216_CVE-2026-151083.md)
-- [🔴 CVE-2026-127507: Oracle Corporation Oracle Database Server](alerts/2026/12/2026-12-18_2216_CVE-2026-127507.md)
-- [🔴 CVE-2026-43499: rtmutex: Use waiter::task instead of current in remove_waiter()](alerts/2026/12/2026-12-18_0907_CVE-2026-43499.md)
 
 <!-- AUTO:END -->
