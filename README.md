@@ -118,6 +118,10 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-156442: Quantum CatDV](alerts/2026/12/2026-12-24_0346_CVE-2026-156442.md)
+- [🔴 CVE-2026-156441: Quantum CatDV](alerts/2026/12/2026-12-24_0346_CVE-2026-156441.md)
+- [🔴 CVE-2026-144980: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-144980.md)
+- [🔴 CVE-2026-125615: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-125615.md)
 - [🔴 CVE-2026-145459: Apple iOS and iPadOS](alerts/2026/12/2026-12-23_0405_CVE-2026-145459.md)
 - [🔴 CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform](alerts/2026/12/2026-12-23_0405_CVE-2026-138442.md)
 - [🔴 CVE-2019-11253: Kubernetes API Server JSON/YAML parsing vulnerable to resource exhaustion attack](alerts/2026/12/2026-12-19_2121_CVE-2019-11253.md)
@@ -129,9 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-146888: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146888.md)
 - [🔴 CVE-2026-146879: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146879.md)
 - [🔴 CVE-2026-146868: Mitel MiCollab and MiVoice](alerts/2026/12/2026-12-19_0920_CVE-2026-146868.md)
-- [🔴 CVE-2026-146859: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146859.md)
-- [🔴 CVE-2026-146857: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-146857.md)
-- [🔴 CVE-2026-152654: SonicWall SMA1000](alerts/2026/12/2026-12-19_0250_CVE-2026-152654.md)
-- [🔴 CVE-2026-151083: Mysqlnd over-reads in greeting and column definition packets](alerts/2026/12/2026-12-18_2216_CVE-2026-151083.md)
 
 <!-- AUTO:END -->
