@@ -118,6 +118,10 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-52728: GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file](alerts/2026/12/2026-12-30_0215_CVE-2026-52728.md)
+- [🔴 CVE-2026-161211: Nu Html Checker: Remote code execution in the checker service through request-supplied schemas](alerts/2026/12/2026-12-30_0215_CVE-2026-161211.md)
+- [🔴 CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability](alerts/2026/12/2026-12-30_0215_CVE-2026-149358.md)
+- [🔴 CVE-2020-15175: Unauthenticated File Deletion in GLPI](alerts/2026/12/2026-12-30_0215_CVE-2020-15175.md)
 - [🔴 CVE-2026-117614: Jenkins Project Jenkins](alerts/2026/12/2026-12-29_1845_CVE-2026-117614.md)
 - [🔴 CVE-2025-53652: Jenkins Project Jenkins Git Parameter Plugin](alerts/2026/12/2026-12-29_1845_CVE-2025-53652.md)
 - [🔴 CVE-2026-155261: Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket](alerts/2026/12/2026-12-29_1039_CVE-2026-155261.md)
@@ -129,9 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-125615: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-125615.md)
 - [🔴 CVE-2026-145459: Apple iOS and iPadOS](alerts/2026/12/2026-12-23_0405_CVE-2026-145459.md)
 - [🔴 CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform](alerts/2026/12/2026-12-23_0405_CVE-2026-138442.md)
-- [🔴 CVE-2019-11253: Kubernetes API Server JSON/YAML parsing vulnerable to resource exhaustion attack](alerts/2026/12/2026-12-19_2121_CVE-2019-11253.md)
-- [🔴 CVE-2026-155117: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155117.md)
-- [🔴 CVE-2026-155112: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155112.md)
-- [🔴 CVE-2026-155111: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155111.md)
 
 <!-- AUTO:END -->
