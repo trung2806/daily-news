@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/29-PM](reports/2026/12/29-PM.md)
 - [2026/12/29-AM](reports/2026/12/29-AM.md)
 - [2026/12/28-PM](reports/2026/12/28-PM.md)
 - [2026/12/28-AM](reports/2026/12/28-AM.md)
@@ -114,10 +115,11 @@ python -m pytest -q tests
 - [2026/12/24-AM](reports/2026/12/24-AM.md)
 - [2026/12/23-PM](reports/2026/12/23-PM.md)
 - [2026/12/23-AM](reports/2026/12/23-AM.md)
-- [2026/12/22-PM](reports/2026/12/22-PM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-117614: Jenkins Project Jenkins](alerts/2026/12/2026-12-29_1845_CVE-2026-117614.md)
+- [🔴 CVE-2025-53652: Jenkins Project Jenkins Git Parameter Plugin](alerts/2026/12/2026-12-29_1845_CVE-2025-53652.md)
 - [🔴 CVE-2026-155261: Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket](alerts/2026/12/2026-12-29_1039_CVE-2026-155261.md)
 - [🔴 CVE-2026-152654: SonicWall SMA1000 Appliances](alerts/2026/12/2026-12-29_1039_CVE-2026-152654.md)
 - [🔴 CVE-2026-139968: Six Apart Movable Type](alerts/2026/12/2026-12-29_1039_CVE-2026-139968.md)
@@ -131,7 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-155117: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155117.md)
 - [🔴 CVE-2026-155112: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155112.md)
 - [🔴 CVE-2026-155111: Mitel MiCollab](alerts/2026/12/2026-12-19_0920_CVE-2026-155111.md)
-- [🔴 CVE-2026-152079: Acronis Acronis Backup](alerts/2026/12/2026-12-19_0920_CVE-2026-152079.md)
-- [🔴 CVE-2026-152070: Acronis Acronis Backup](alerts/2026/12/2026-12-19_0920_CVE-2026-152070.md)
 
 <!-- AUTO:END -->
