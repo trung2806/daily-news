@@ -118,6 +118,7 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-149566: VMware vCenter sendmail authenticated command-injection vulnerability](alerts/2026/12/2026-12-31_0438_CVE-2026-149566.md)
 - [🔴 CVE-2026-52728: GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file](alerts/2026/12/2026-12-30_0215_CVE-2026-52728.md)
 - [🔴 CVE-2026-161211: Nu Html Checker: Remote code execution in the checker service through request-supplied schemas](alerts/2026/12/2026-12-30_0215_CVE-2026-161211.md)
 - [🔴 CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability](alerts/2026/12/2026-12-30_0215_CVE-2026-149358.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-144980: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-144980.md)
 - [🔴 CVE-2026-125615: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-125615.md)
 - [🔴 CVE-2026-145459: Apple iOS and iPadOS](alerts/2026/12/2026-12-23_0405_CVE-2026-145459.md)
-- [🔴 CVE-2026-138442: Unauthenticated Sandbox Escape in ServiceNow AI Platform](alerts/2026/12/2026-12-23_0405_CVE-2026-138442.md)
 
 <!-- AUTO:END -->
