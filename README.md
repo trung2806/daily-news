@@ -101,6 +101,7 @@ python -m pytest -q tests
 
 ### Bản tin gần nhất
 
+- [2026/12/31-AM](reports/2026/12/31-AM.md)
 - [2026/12/30-PM](reports/2026/12/30-PM.md)
 - [2026/12/30-AM](reports/2026/12/30-AM.md)
 - [2026/12/29-PM](reports/2026/12/29-PM.md)
@@ -114,10 +115,17 @@ python -m pytest -q tests
 - [2026/12/25-PM](reports/2026/12/25-PM.md)
 - [2026/12/25-AM](reports/2026/12/25-AM.md)
 - [2026/12/24-PM](reports/2026/12/24-PM.md)
-- [2026/12/24-AM](reports/2026/12/24-AM.md)
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-94182: PaperCut NG/MF: Improper authorization in XMLRPC endpoint](alerts/2026/12/2026-12-31_0859_CVE-2026-94182.md)
+- [🔴 CVE-2026-160619: PaperCut MF](alerts/2026/12/2026-12-31_0859_CVE-2026-160619.md)
+- [🔴 CVE-2026-160618: Scan destination validation](alerts/2026/12/2026-12-31_0859_CVE-2026-160618.md)
+- [🔴 CVE-2026-160616: Configuration can be changed by non-privileged users](alerts/2026/12/2026-12-31_0859_CVE-2026-160616.md)
+- [🔴 CVE-2026-149566: VMware vCenter sendmail authenticated command-injection vulnerability](alerts/2026/12/2026-12-31_0859_CVE-2026-149566.md)
+- [🔴 CVE-2026-13403: Trellix Trellix HX Console](alerts/2026/12/2026-12-31_0859_CVE-2026-13403.md)
+- [🔴 CVE-2026-107105: Trellix Trellix HX Console](alerts/2026/12/2026-12-31_0859_CVE-2026-107105.md)
+- [🔴 CVE-2026-107101: Trellix Trellix HX Console](alerts/2026/12/2026-12-31_0859_CVE-2026-107101.md)
 - [🔴 CVE-2026-149566: VMware vCenter sendmail authenticated command-injection vulnerability](alerts/2026/12/2026-12-31_0438_CVE-2026-149566.md)
 - [🔴 CVE-2026-52728: GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file](alerts/2026/12/2026-12-30_0215_CVE-2026-52728.md)
 - [🔴 CVE-2026-161211: Nu Html Checker: Remote code execution in the checker service through request-supplied schemas](alerts/2026/12/2026-12-30_0215_CVE-2026-161211.md)
@@ -125,13 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2020-15175: Unauthenticated File Deletion in GLPI](alerts/2026/12/2026-12-30_0215_CVE-2020-15175.md)
 - [🔴 CVE-2026-117614: Jenkins Project Jenkins](alerts/2026/12/2026-12-29_1845_CVE-2026-117614.md)
 - [🔴 CVE-2025-53652: Jenkins Project Jenkins Git Parameter Plugin](alerts/2026/12/2026-12-29_1845_CVE-2025-53652.md)
-- [🔴 CVE-2026-155261: Rocket Terminal Emulator Web Edition (RTE Web) unauthenticated WebSocket](alerts/2026/12/2026-12-29_1039_CVE-2026-155261.md)
-- [🔴 CVE-2026-152654: SonicWall SMA1000 Appliances](alerts/2026/12/2026-12-29_1039_CVE-2026-152654.md)
-- [🔴 CVE-2026-139968: Six Apart Movable Type](alerts/2026/12/2026-12-29_1039_CVE-2026-139968.md)
-- [🔴 CVE-2026-156442: Quantum CatDV](alerts/2026/12/2026-12-24_0346_CVE-2026-156442.md)
-- [🔴 CVE-2026-156441: Quantum CatDV](alerts/2026/12/2026-12-24_0346_CVE-2026-156441.md)
-- [🔴 CVE-2026-144980: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-144980.md)
-- [🔴 CVE-2026-125615: Six Apart Movable Type](alerts/2026/12/2026-12-24_0346_CVE-2026-125615.md)
-- [🔴 CVE-2026-145459: Apple iOS and iPadOS](alerts/2026/12/2026-12-23_0405_CVE-2026-145459.md)
 
 <!-- AUTO:END -->
