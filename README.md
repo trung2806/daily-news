@@ -118,6 +118,7 @@ python -m pytest -q tests
 
 ### Cảnh báo P1 gần nhất
 
+- [🔴 CVE-2026-126260: Fortinet FortiAnalyzer](alerts/2027/01/2027-01-02_1405_CVE-2026-126260.md)
 - [🔴 CVE-2026-160777: HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets](alerts/2027/01/2027-01-01_0544_CVE-2026-160777.md)
 - [🔴 CVE-2026-94182: PaperCut NG/MF: Improper authorization in XMLRPC endpoint](alerts/2026/12/2026-12-31_0859_CVE-2026-94182.md)
 - [🔴 CVE-2026-160619: PaperCut MF](alerts/2026/12/2026-12-31_0859_CVE-2026-160619.md)
@@ -132,6 +133,5 @@ python -m pytest -q tests
 - [🔴 CVE-2026-161211: Nu Html Checker: Remote code execution in the checker service through request-supplied schemas](alerts/2026/12/2026-12-30_0215_CVE-2026-161211.md)
 - [🔴 CVE-2026-149358: CAREL boss Supervisors Use of Weak Credentials Vulnerability](alerts/2026/12/2026-12-30_0215_CVE-2026-149358.md)
 - [🔴 CVE-2020-15175: Unauthenticated File Deletion in GLPI](alerts/2026/12/2026-12-30_0215_CVE-2020-15175.md)
-- [🔴 CVE-2026-117614: Jenkins Project Jenkins](alerts/2026/12/2026-12-29_1845_CVE-2026-117614.md)
 
 <!-- AUTO:END -->
